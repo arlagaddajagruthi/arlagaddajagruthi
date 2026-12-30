@@ -5,7 +5,7 @@
 I work on marine-debris detection from satellite imagery, and I build web apps with a focus on AI and security.
 **Open to software engineering, data and ML opportunities, and research collaboration.**
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jagruthi-arlagadda)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jagruthi-arlagadda-48b2512ab/)
 [![Email](https://img.shields.io/badge/Email-Say_hello-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:arlagaddajagruthi@gmail.com)
 
 ## 🔬 Final-year project: MARI Scan (team)
