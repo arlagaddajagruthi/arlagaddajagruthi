@@ -74,13 +74,6 @@ Also: REST APIs, and basic AWS, GCP and Azure.
 - Designed and built a smart canteen ordering system after talking to about 20 students
 - Built the club’s recruitment landing page
 
-## 🤝 Leadership and achievements
-
-- Taught Data Structures and Algorithms in 7 peer sessions of about 90 students each
-- Led logistics and activity planning for a 7-day NSS camp
-- Winter of Code contributor: about 4 issues fixed, about 150 bounty points
-- Winner, intramural badminton tournament
-
 ## 🌱 Now
 
 - Data Science and Machine Learning, IIT Guwahati (2024–2026)
